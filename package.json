@@ -1,0 +1,22 @@
+{
+  "name": "orangehrm_automation_project",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "test": "npx playwright test",
+    "posttest": "ts-node backup-Report.ts"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "devDependencies": {
+    "@playwright/test": "^1.49.1",
+    "@types/node": "^22.10.1"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.7",
+    "eslint": "^9.17.0",
+    "prettier": "^3.4.2"
+  }
+}

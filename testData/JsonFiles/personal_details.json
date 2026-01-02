@@ -1,0 +1,13 @@
+{
+    "firstName" : "Vinod",
+    "middleName" : "Kumar",
+    "lastName" : "Golla",
+    "employeeID" : "3179",
+    "otherID" : "6475",
+    "licenseNumber" : "APTS2345",
+    "licenseExpiryDate" : "2042-22-04",
+    "dateOfBirth" : "1998-01-01",
+    "testField" : "445",
+    "gender"  : ["Male","Female"]
+
+}

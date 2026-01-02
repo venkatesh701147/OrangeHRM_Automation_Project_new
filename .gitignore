@@ -1,0 +1,12 @@
+
+/playwright-report/
+/blob-report/
+/playwright/.cache/
+/index.html/
+playwright-report/index.html
+test-results/.last-run.json
+test-results/dashboard-dashboardPage-Or-7bbba-b-module-in-dashboard-page--chromium/test-finished-1.png
+test-results/dashboard-dashboardPage-Or-7bbba-b-module-in-dashboard-page--chromium/trace.zip
+playwright-report/index.html
+node_modules/
+/test-results/

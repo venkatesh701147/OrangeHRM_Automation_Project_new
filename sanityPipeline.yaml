@@ -1,0 +1,11 @@
+steps:
+  - label: ":playwright: Run Playwright Tests"
+    command:
+      - 'npx playwright test --grep "@sanity" --trace on --reporter=html'
+
+    artifact_paths:
+      - 'playwright-report/**/*'
+      
+    agents:
+      queue: "default"  # Use the default queue
+        

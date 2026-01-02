@@ -1,0 +1,12 @@
+
+steps:      
+  - label: ":playwright: Run Playwright Tests"
+    command:
+      - "npx playwright test /e2e/loginPage.spec.ts --trace on"
+      - "npx playwright test /e2e/dashboardPage.spec.ts --trace on"  # Run Playwright tests
+
+    artifact_paths:
+      - 'playwright-report/**/*'
+      
+    agents:
+      queue: "default"  # Use the default queue

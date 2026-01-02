@@ -1,0 +1,12 @@
+{
+    "firstName" : "Vinod",
+    "middleName" : "Kumar",
+    "lastName" : "Golla",
+    "vacancy" : "Software Engineer",
+    "email" : "vinodkumar.golla@atmecs.com",
+    "contactNumber" : "916281350853",
+    "keywords" : ["Good" , "Okay"],
+    "notes" : "A Genuine Candidate To Hire",
+    "dataConsent" : true,
+    "date" : ""
+}
